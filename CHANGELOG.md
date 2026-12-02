@@ -2,6 +2,10 @@
 
 ## English
 
+### 0.0.12
+- Align layers and different sources with three new priorities.
+- Ctrl-click track names to adjust their delays or levels together.
+
 ### 0.0.11
 - Delay values stay with their own tracks when a project opens.
 - Apply automatically switches off after alignment.
@@ -42,6 +46,10 @@
 The first version.
 
 ## Русский
+
+### 0.0.12
+- Три новых приоритета выравнивания слоёв и разных источников.
+- Выделяйте дорожки через Ctrl и меняйте их задержку или уровень вместе.
 
 ### 0.0.11
 - При открытии проекта значения Delay остаются у своих дорожек.
