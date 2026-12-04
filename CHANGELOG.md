@@ -2,6 +2,10 @@
 
 ## English
 
+### 0.0.13
+- In REAPER, groups are separated by project when instances run in the main REAPER process.
+- When a bridged instance is present, groups use the previous shared behavior to keep tracks connected.
+
 ### 0.0.12
 - Align layers and different sources with three new priorities.
 - Ctrl-click track names to adjust their delays or levels together.
@@ -46,6 +50,10 @@
 The first version.
 
 ## Русский
+
+### 0.0.13
+- В REAPER группы разделяются по проектам, когда экземпляры работают в основном процессе REAPER.
+- Если экземпляр работает в отдельном процессе, группы используют прежний общий режим для сохранения связи дорожек.
 
 ### 0.0.12
 - Три новых приоритета выравнивания слоёв и разных источников.

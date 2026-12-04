@@ -1,5 +1,5 @@
 {
-  "version": "0.0.12",
+  "version": "0.0.13",
   "url": "https://ssm-audio.github.io/best-align-3/download.html",
-  "notes": "Align layers and different sources with three new priorities.\nCtrl-click track names to adjust their delays or levels together."
+  "notes": "In REAPER, groups are separated by project when instances run in the main REAPER process.\nWhen a bridged instance is present, groups use the previous shared behavior to keep tracks connected."
 }
